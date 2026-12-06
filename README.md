@@ -58,7 +58,7 @@ This project uses a unique versioning rule. Please check the version difference 
     *   **Meaning**: Major new features or architecture changes.
     *   **Advice**: **⚠️ When you see a major version bump, ALWAYS hit `RESTORE` to revert to stock first, then update the app!** This prevents node conflicts that could cause system crashes.
 
-##* 🛡️ **零分區修改 & 臨時 Root 友善 / Zero-Partition Touch & Temp-Root Safe**：
+## 🛡️ **零分區修改 & 臨時 Root 友善 / Zero-Partition Touch & Temp-Root Safe**：
   * 本工具採用純執行期（Runtime）動態調校，**絕不修改 `boot`、`init_boot`、`system` 或 `vendor` 等任何系統分區**，不觸發 AVB 啟動校驗，重啟手機即可自動恢復出廠狀態（零變磚風險，未解鎖 BL 的臨時 Root 機型亦可安心使用）。
   * **定位說明**：為了換取極致安全性與輕量化，本工具僅做「進遊戲前的靜態環境解限制」（重啟後失效，實用性偏輕量基礎），不取代 `fas-rs` 等常駐型動態調度模組。
   * *(This tool performs runtime-only parameter tuning and **NEVER modifies `boot`, `system`, or `vendor` partitions**. Rebooting automatically reverts all changes with zero brick risk—safe even for locked-bootloader temporary-root devices. Note: Designed strictly as a lightweight pre-game environment unlocker rather than a persistent heavy scheduler.)*
