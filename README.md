@@ -71,6 +71,12 @@ This app involves root access and deep system modifications. It may cause device
 2.  打開 App，點擊 **⚡ INJECT** 進入性能釋放模式。/ Open the app and tap **⚡ INJECT**.
 3.  打完遊戲或日常使用時，點擊 **↺ RESTORE** 恢復原廠溫控與調度狀態。/ Tap **↺ RESTORE** after gaming to revert to stock state.
 
+## 📢 更新提醒 / Update Notice
+
+⚠️ **本 App 為純本地無聯網工具，無自動檢查更新功能。請自行關注 GitHub Releases 頁面。若遇到大版本（+1.0）更新，請務必先按 `RESTORE` 恢復原廠。開發者只有 15 歲，寫聯網代碼太麻煩了，請見諒。😂**
+
+⚠️ **This app is a purely local, offline tool with NO auto-update checker. Please keep an eye on the GitHub Releases page yourself. When a major version (+1.0) is released, always hit `RESTORE` first. The 15-year-old developer is too lazy to write networking code, please understand. 😂**
+
 ---
 *Created with Deepseek and Gemini AI. (This README was also written by Deepseek, because I have no idea what to say)*
 *BTW, the developer is only 15 years old. I hope there won't be too many bugs!*
