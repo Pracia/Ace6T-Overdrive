@@ -38,25 +38,25 @@ This is a standalone Android App designed to unleash the full potential of the O
 
 ## 📌 版本號更新規則 / Versioning Rule
 
-本專案採用極客專屬的「危險等級版控法」，請在更新前務必確認版本號：
+本專案採用獨特的雙軌版本號命名規則，請在更新前確認版本差異：
 
-*   **`+0.1`（如 v9.12 ➡️ v9.13）｜日常優化**：
-    包含底層優化、Bug 修復、UI 微調。
-    👉 **操作建議**：可以直接覆蓋安裝，放心按 `INJECT`。
+*   **`+0.1` (例如：v9.12 -> v9.13)**：
+    *   **說明**：底層優化、Bug 修復、UI 微調。
+    *   **建議**：可以直接覆蓋安裝，安心按 `INJECT` 即可。
+*   **`+1.0` (例如：v9.13 -> v10.0)**：
+    *   **說明**：重大新功能加入、架構調整。
+    *   **建議**：**⚠️ 看到此版本，請務必先按 `RESTORE` 恢復原廠設定，再進行 App 更新！** 避免新舊底層節點衝突導致系統異常。
 
-*   **`+1.0`（如 v9.13 ➡️ v10.0）｜史詩級更新**：
-    包含重大新功能、架構調整（如加入線程優化）。
-    👉 **操作建議**：**請先按 `RESTORE` 恢復原廠狀態！** 再進行更新，以免底層節點衝突導致變磚。
+---
 
-This project uses a hardcore "danger-level" versioning system. Please check the version number before updating:
+This project uses a unique versioning rule. Please check the version difference before updating:
 
-*   **`+0.1` (e.g., v9.12 ➡️ v9.13) | Daily Optimization**:
-    Includes low-level tweaks, bug fixes, and UI micro-adjustments.
-    👉 **Action**: Safe to overwrite and directly tap `INJECT`.
-
-*   **`+1.0` (e.g., v9.13 ➡️ v10.0) | Epic Update**:
-    Includes major new features and architecture changes (e.g., Thread Optimization).
-    👉 **Action**: **PLEASE TAP `RESTORE` FIRST!** Revert to stock before updating to prevent node conflicts and bricking.
+*   **`+0.1` (e.g., v9.12 -> v9.13)**:
+    *   **Meaning**: Under-the-hood optimizations, bug fixes, or UI tweaks.
+    *   **Advice**: Safe to overwrite install. Just hit `INJECT` and enjoy.
+*   **`+1.0` (e.g., v9.13 -> v10.0)**:
+    *   **Meaning**: Major new features or architecture changes.
+    *   **Advice**: **⚠️ When you see a major version bump, ALWAYS hit `RESTORE` to revert to stock first, then update the app!** This prevents node conflicts that could cause system crashes.
 
 ## ⚠️ 免責聲明 / Disclaimer
 
