@@ -36,6 +36,28 @@ This is a standalone Android App designed to unleash the full potential of the O
 *   **Root 權限 / Root Access**：KernelSU / Magisk (需授予 `su` 權限 / Requires `su` permission)
 *   **環境 / Environment**：Shizuku (選用，用於臨時 Root / Optional, for temporary root)
 
+## 📌 版本號更新規則 / Versioning Rule
+
+本專案採用極客專屬的「危險等級版控法」，請在更新前務必確認版本號：
+
+*   **`+0.1`（如 v9.12 ➡️ v9.13）｜日常優化**：
+    包含底層優化、Bug 修復、UI 微調。
+    👉 **操作建議**：可以直接覆蓋安裝，放心按 `INJECT`。
+
+*   **`+1.0`（如 v9.13 ➡️ v10.0）｜史詩級更新**：
+    包含重大新功能、架構調整（如加入線程優化）。
+    👉 **操作建議**：**請先按 `RESTORE` 恢復原廠狀態！** 再進行更新，以免底層節點衝突導致變磚。
+
+This project uses a hardcore "danger-level" versioning system. Please check the version number before updating:
+
+*   **`+0.1` (e.g., v9.12 ➡️ v9.13) | Daily Optimization**:
+    Includes low-level tweaks, bug fixes, and UI micro-adjustments.
+    👉 **Action**: Safe to overwrite and directly tap `INJECT`.
+
+*   **`+1.0` (e.g., v9.13 ➡️ v10.0) | Epic Update**:
+    Includes major new features and architecture changes (e.g., Thread Optimization).
+    👉 **Action**: **PLEASE TAP `RESTORE` FIRST!** Revert to stock before updating to prevent node conflicts and bricking.
+
 ## ⚠️ 免責聲明 / Disclaimer
 
 **USE AT YOUR OWN RISK! 請自行承擔風險！**
