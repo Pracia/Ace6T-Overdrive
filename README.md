@@ -1,2 +1,54 @@
 # Ace6T-Overdrive
 專為一加 Ace 6T 打造的賽博龐克風格溫控突破與性能釋放工具。Cyberpunk-style thermal bypass and performance tuning tool for OnePlus Ace 6T.
+# 🚀 ADRENO-829 OVERDRIVE v9.12
+
+> 專為一加 Ace 6T 打造的「賽博龐克風格」溫控突破與性能釋放工具。
+> Cyberpunk-style thermal bypass and performance tuning tool exclusively for OnePlus Ace 6T.
+
+## 📖 專案簡介 / Introduction
+
+這是一個專為 OnePlus Ace 6T (Adreno 829) 開發的原生 Android App。
+**本工具不解鎖硬體物理超頻**，僅移除系統軟體層面的限制（如溫控降頻、後台冗餘），讓手機發揮 100% 原廠應有的硬體實力。採用沉浸式終端機（Terminal）UI，結合 KernelSU 實現一鍵性能釋放與完美還原。
+
+This is a standalone Android App designed to unleash the full potential of the OnePlus Ace 6T (Adreno 829). Built with a retro terminal UI, it provides a one-click solution for thermal bypass, CPU/GPU scheduling, and network optimization.
+
+## ✨ 核心特色 / Features
+
+*   **🖥️ 沉浸式 Terminal UI / Immersive Terminal UI**：內建淺紅（假報錯）、暗紅（真報錯）與綠色（成功）的終端機輸出特效，給你最硬核的視覺體驗。 (Built-in light red (fake error), dark red (real error), and green (success) terminal output effects for the most hardcore visual experience.)
+*   **🛡️ 安全至上 / Safety First**：執行前自動將原廠參數備份至 App 私有目錄 (`/data/data/com.ace6t.overdrive/files/`)，一鍵 RESTORE 完美還原，附帶震撼的還原小劇場。(Automatically backs up stock parameters to the app's private directory and restores them with a dramatic "Restore" sequence.)
+*   **⚡ 9 階段底層優化 / 9-Stage Optimization**：
+    *   Stage 01: 突破軟體溫控策略 (`sconfig`) / Bypass software thermal policy
+    *   Stage 02: GPU 按需調度 (`ON-DEMAND`) / GPU On-Demand scheduling
+    *   Stage 03: 低功耗 RAM 與 Swappiness 調校 / Low-power RAM & Swappiness tuning
+    *   Stage 04: 停用冗餘 OTA / 商店 / 遊戲助手 / Disable redundant OTA/Market/Game Space
+    *   Stage 05: 開啟 BBR 網路擁塞控制 / Enable BBR network congestion control
+    *   Stage 06: 觸控回報與輸入排程優化 / Touch reporting & input scheduling optimization
+    *   Stage 07: 維持當前螢幕刷新率策略 / Preserve current refresh rate strategy
+    *   Stage 08: 音訊延遲與排程優化 / Audio latency & scheduling optimization
+    *   Stage 09: CPU 調度器切換至 `schedutil` / Switch CPU governor to `schedutil`
+*   **🤝 完美兼容 FAS-RS / FAS-RS Compatible**：本 App 負責解除系統底層限制，解除後交給 FAS-RS 進行精準的動態幀率調度。(This app bypasses system limits, then lets FAS-RS handle dynamic frame rate scheduling.)
+
+## 🛠️ 前置需求與適用機型 / Requirements & Compatibility
+
+*   **適用機型 / Supported Device**：OnePlus Ace 6T (Adreno 829)
+*   **其他機型 / Other Devices**：因為我只有一台 Ace 6T，其他機型（如 Adreno 840/850 等）我沒錢買來測試。**你可以下載試試看，但我不保證會不會把手機變成磚塊。** 如果你發現報錯路徑不一樣，歡迎提 Issue 告訴我，但我才 15 歲，不一定會修。 😂
+    *(Because I only have one Ace 6T, I have no money to buy other devices (like Adreno 840/850) for testing. **You can download and try it, but I don't guarantee it won't brick your phone.** If you find different error paths, feel free to open an Issue, but I'm only 15 and might not fix it. 😂)*
+*   **Root 權限 / Root Access**：KernelSU / Magisk (需授予 `su` 權限 / Requires `su` permission)
+*   **環境 / Environment**：Shizuku (選用，用於臨時 Root / Optional, for temporary root)
+
+## ⚠️ 免責聲明 / Disclaimer
+
+**USE AT YOUR OWN RISK! 請自行承擔風險！**
+本專案涉及 Root 權限與底層系統修改，可能導致設備發熱、耗電增加甚至硬體損壞（如虛焊）。開發者不對任何設備損壞、資料遺失或保固失效負責。請確保你了解自己在做什麼，並建議搭配散熱背夾使用。
+
+This app involves root access and deep system modifications. It may cause device overheating, battery drain, or hardware damage. The developer is not responsible for bricked devices or voided warranties. Please use a cooling fan for heavy gaming.
+
+## 💡 使用方法 / Usage
+
+1.  確保手機已獲取 Root 權限。/ Ensure your device is rooted.
+2.  打開 App，點擊 **⚡ INJECT** 進入性能釋放模式。/ Open the app and tap **⚡ INJECT**.
+3.  打完遊戲或日常使用時，點擊 **↺ RESTORE** 恢復原廠溫控與調度狀態。/ Tap **↺ RESTORE** after gaming to revert to stock state.
+
+---
+*Created with Deepseek and Gemini AI. (This README was also written by Deepseek, because I have no idea what to say)*
+*BTW, the developer is only 15 years old. I hope there won't be too many bugs!*
